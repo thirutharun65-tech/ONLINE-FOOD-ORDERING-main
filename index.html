@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spice & Taste — Order Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Restaurant Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark">&#127859;</span>
+        <div class="brand-text">
+          <h1>Spice &amp; Taste</h1>
+          <p class="tagline">Kitchen open &middot; Order straight to the pass</p>
+        </div>
+      </div>
+      <div class="header-note">
+        <span class="dot"></span> Taking orders now
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+
+    <!-- Food Menu -->
+    <section class="menu-section" aria-labelledby="menu-heading">
+      <div class="section-heading">
+        <span class="eyebrow">The Menu</span>
+        <h2 id="menu-heading">Pick your plates</h2>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+
+        <article class="menu-card" data-item="Burger" data-price="120">
+          <div class="card-top">
+            <span class="card-icon">&#127828;</span>
+            <label class="check-wrap">
+              <input type="checkbox" class="item-check" data-item="Burger" data-price="120">
+              <span class="checkmark"></span>
+            </label>
+          </div>
+          <h3 class="item-name">Burger</h3>
+          <p class="item-price" id="price-burger">&#8377;120</p>
+          <div class="qty-row">
+            <label for="qty-burger">Qty</label>
+            <div class="qty-stepper">
+              <button type="button" class="qty-btn qty-minus" data-target="qty-burger" aria-label="Decrease Burger quantity" disabled>&#8722;</button>
+              <input type="number" id="qty-burger" class="item-qty" data-item="Burger" min="0" value="0" disabled readonly>
+              <button type="button" class="qty-btn qty-plus" data-target="qty-burger" aria-label="Increase Burger quantity" disabled>+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-item="Pizza" data-price="250">
+          <div class="card-top">
+            <span class="card-icon">&#127829;</span>
+            <label class="check-wrap">
+              <input type="checkbox" class="item-check" data-item="Pizza" data-price="250">
+              <span class="checkmark"></span>
+            </label>
+          </div>
+          <h3 class="item-name">Pizza</h3>
+          <p class="item-price" id="price-pizza">&#8377;250</p>
+          <div class="qty-row">
+            <label for="qty-pizza">Qty</label>
+            <div class="qty-stepper">
+              <button type="button" class="qty-btn qty-minus" data-target="qty-pizza" aria-label="Decrease Pizza quantity" disabled>&#8722;</button>
+              <input type="number" id="qty-pizza" class="item-qty" data-item="Pizza" min="0" value="0" disabled readonly>
+              <button type="button" class="qty-btn qty-plus" data-target="qty-pizza" aria-label="Increase Pizza quantity" disabled>+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-item="Sandwich" data-price="90">
+          <div class="card-top">
+            <span class="card-icon">&#129386;</span>
+            <label class="check-wrap">
+              <input type="checkbox" class="item-check" data-item="Sandwich" data-price="90">
+              <span class="checkmark"></span>
+            </label>
+          </div>
+          <h3 class="item-name">Sandwich</h3>
+          <p class="item-price" id="price-sandwich">&#8377;90</p>
+          <div class="qty-row">
+            <label for="qty-sandwich">Qty</label>
+            <div class="qty-stepper">
+              <button type="button" class="qty-btn qty-minus" data-target="qty-sandwich" aria-label="Decrease Sandwich quantity" disabled>&#8722;</button>
+              <input type="number" id="qty-sandwich" class="item-qty" data-item="Sandwich" min="0" value="0" disabled readonly>
+              <button type="button" class="qty-btn qty-plus" data-target="qty-sandwich" aria-label="Increase Sandwich quantity" disabled>+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-item="Fries" data-price="80">
+          <div class="card-top">
+            <span class="card-icon">&#127839;</span>
+            <label class="check-wrap">
+              <input type="checkbox" class="item-check" data-item="Fries" data-price="80">
+              <span class="checkmark"></span>
+            </label>
+          </div>
+          <h3 class="item-name">Fries</h3>
+          <p class="item-price" id="price-fries">&#8377;80</p>
+          <div class="qty-row">
+            <label for="qty-fries">Qty</label>
+            <div class="qty-stepper">
+              <button type="button" class="qty-btn qty-minus" data-target="qty-fries" aria-label="Decrease Fries quantity" disabled>&#8722;</button>
+              <input type="number" id="qty-fries" class="item-qty" data-item="Fries" min="0" value="0" disabled readonly>
+              <button type="button" class="qty-btn qty-plus" data-target="qty-fries" aria-label="Increase Fries quantity" disabled>+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-item="Juice" data-price="60">
+          <div class="card-top">
+            <span class="card-icon">&#129380;</span>
+            <label class="check-wrap">
+              <input type="checkbox" class="item-check" data-item="Juice" data-price="60">
+              <span class="checkmark"></span>
+            </label>
+          </div>
+          <h3 class="item-name">Juice</h3>
+          <p class="item-price" id="price-juice">&#8377;60</p>
+          <div class="qty-row">
+            <label for="qty-juice">Qty</label>
+            <div class="qty-stepper">
+              <button type="button" class="qty-btn qty-minus" data-target="qty-juice" aria-label="Decrease Juice quantity" disabled>&#8722;</button>
+              <input type="number" id="qty-juice" class="item-qty" data-item="Juice" min="0" value="0" disabled readonly>
+              <button type="button" class="qty-btn qty-plus" data-target="qty-juice" aria-label="Increase Juice quantity" disabled>+</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Customer Details Form + Order Summary -->
+    <aside class="order-panel">
+
+      <section class="details-card" aria-labelledby="details-heading">
+        <span class="eyebrow">Step 2</span>
+        <h2 id="details-heading">Your details</h2>
+
+        <form id="customerForm" novalidate>
+          <div class="field">
+            <label for="custName">Name</label>
+            <input type="text" id="custName" placeholder="Arun">
+            <span class="field-error" id="err-name"></span>
+          </div>
+
+          <div class="field">
+            <label for="custMobile">Mobile number</label>
+            <input type="tel" id="custMobile" placeholder="98765 43210">
+            <span class="field-error" id="err-mobile"></span>
+          </div>
+
+          <div class="field">
+            <label for="custAddress">Address</label>
+            <textarea id="custAddress" rows="3" placeholder="Where should we deliver?"></textarea>
+            <span class="field-error" id="err-address"></span>
+          </div>
+
+          <button type="submit" class="place-order-btn">Place order</button>
+        </form>
+      </section>
+
+      <!-- Order Summary -->
+      <section class="summary-card" aria-labelledby="summary-heading">
+        <span class="eyebrow">Kitchen ticket</span>
+        <h2 id="summary-heading">Order summary</h2>
+
+        <div id="summaryBody" class="summary-body">
+          <p class="summary-empty">Nothing on the ticket yet — pick a few dishes.</p>
+        </div>
+
+        <div id="thankYou" class="thank-you hidden">
+          Thank You for Ordering!
+        </div>
+      </section>
+
+    </aside>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Spice &amp; Taste &middot; Fresh, fired, delivered.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
