@@ -163,6 +163,36 @@ function escapeHtml(text) {
   return div.innerHTML;
 }
 
+// Reset form and menu selections
+function resetOrder() {
+  // Clear form inputs
+  form.reset();
+  
+  // Uncheck all items and reset quantities
+  document.querySelectorAll(".item-check").forEach(function (checkbox) {
+    checkbox.checked = false;
+    const card = checkbox.closest(".menu-card");
+    const qtyInput = card.querySelector(".item-qty");
+    const minusBtn = card.querySelector(".qty-minus");
+    const plusBtn = card.querySelector(".qty-plus");
+    
+    qtyInput.value = 0;
+    qtyInput.disabled = true;
+    minusBtn.disabled = true;
+    plusBtn.disabled = true;
+    
+    updateCardPrice(card);
+  });
+  
+  // Clear all field errors
+  clearFieldError(nameInput);
+  clearFieldError(mobileInput);
+  clearFieldError(addressInput);
+  
+  // Reset summary
+  summaryBody.innerHTML = '<p class="summary-empty">Nothing on the ticket yet — pick a few dishes.</p>';
+}
+
 // Handle order submission
 form.addEventListener("submit", function (event) {
   event.preventDefault();
@@ -191,4 +221,10 @@ form.addEventListener("submit", function (event) {
 
   // Show Thank You message
   thankYou.classList.remove("hidden");
+  
+  // Reset form after 2 seconds for next order
+  setTimeout(function () {
+    resetOrder();
+    thankYou.classList.add("hidden");
+  }, 3000);
 });
